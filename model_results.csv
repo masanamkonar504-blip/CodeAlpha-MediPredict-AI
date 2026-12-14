@@ -1,0 +1,13 @@
+Disease,Algorithm,Accuracy,Precision,Recall,F1 Score,ROC AUC
+Heart Disease,Logistic Regression,0.8689,0.8125,0.9286,0.8667,0.9513
+Heart Disease,Random Forest,0.9016,0.8438,0.9643,0.9,0.9567
+Heart Disease,SVM,0.8689,0.8125,0.9286,0.8667,0.9437
+Heart Disease,XGBoost,0.8689,0.8333,0.8929,0.8621,0.9448
+Diabetes,Logistic Regression,0.9423,0.9833,0.9219,0.9516,0.9906
+Diabetes,Random Forest,0.9808,0.9844,0.9844,0.9844,0.9984
+Diabetes,SVM,0.9712,0.9841,0.9688,0.9764,0.9984
+Diabetes,XGBoost,0.9615,0.9839,0.9531,0.9683,0.9965
+Breast Cancer,Logistic Regression,0.9649,0.975,0.9286,0.9512,0.996
+Breast Cancer,Random Forest,0.9737,1.0,0.9286,0.963,0.9977
+Breast Cancer,SVM,0.9825,0.9762,0.9762,0.9762,0.9954
+Breast Cancer,XGBoost,0.9561,1.0,0.881,0.9367,0.9974

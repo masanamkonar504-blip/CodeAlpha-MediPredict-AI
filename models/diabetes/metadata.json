@@ -1,0 +1,149 @@
+{
+    "disease": "Diabetes",
+    "best_algorithm": "Random Forest",
+    "best_f1_score": 0.984375,
+    "features": [
+        {
+            "name": "age",
+            "type": "numeric",
+            "default": 47.5,
+            "minimum": 16.0,
+            "maximum": 90.0
+        },
+        {
+            "name": "gender",
+            "type": "categorical",
+            "categories": [
+                "Female",
+                "Male"
+            ],
+            "default": "Male"
+        },
+        {
+            "name": "polyuria",
+            "type": "categorical",
+            "categories": [
+                "No",
+                "Yes"
+            ],
+            "default": "No"
+        },
+        {
+            "name": "polydipsia",
+            "type": "categorical",
+            "categories": [
+                "No",
+                "Yes"
+            ],
+            "default": "No"
+        },
+        {
+            "name": "sudden_weight_loss",
+            "type": "categorical",
+            "categories": [
+                "No",
+                "Yes"
+            ],
+            "default": "No"
+        },
+        {
+            "name": "weakness",
+            "type": "categorical",
+            "categories": [
+                "No",
+                "Yes"
+            ],
+            "default": "Yes"
+        },
+        {
+            "name": "polyphagia",
+            "type": "categorical",
+            "categories": [
+                "No",
+                "Yes"
+            ],
+            "default": "No"
+        },
+        {
+            "name": "genital_thrush",
+            "type": "categorical",
+            "categories": [
+                "No",
+                "Yes"
+            ],
+            "default": "No"
+        },
+        {
+            "name": "visual_blurring",
+            "type": "categorical",
+            "categories": [
+                "No",
+                "Yes"
+            ],
+            "default": "No"
+        },
+        {
+            "name": "itching",
+            "type": "categorical",
+            "categories": [
+                "No",
+                "Yes"
+            ],
+            "default": "No"
+        },
+        {
+            "name": "irritability",
+            "type": "categorical",
+            "categories": [
+                "No",
+                "Yes"
+            ],
+            "default": "No"
+        },
+        {
+            "name": "delayed_healing",
+            "type": "categorical",
+            "categories": [
+                "No",
+                "Yes"
+            ],
+            "default": "No"
+        },
+        {
+            "name": "partial_paresis",
+            "type": "categorical",
+            "categories": [
+                "No",
+                "Yes"
+            ],
+            "default": "No"
+        },
+        {
+            "name": "muscle_stiffness",
+            "type": "categorical",
+            "categories": [
+                "No",
+                "Yes"
+            ],
+            "default": "No"
+        },
+        {
+            "name": "alopecia",
+            "type": "categorical",
+            "categories": [
+                "No",
+                "Yes"
+            ],
+            "default": "No"
+        },
+        {
+            "name": "obesity",
+            "type": "categorical",
+            "categories": [
+                "No",
+                "Yes"
+            ],
+            "default": "No"
+        }
+    ]
+}

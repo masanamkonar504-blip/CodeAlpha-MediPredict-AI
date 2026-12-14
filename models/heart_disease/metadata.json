@@ -1,0 +1,98 @@
+{
+    "disease": "Heart Disease",
+    "best_algorithm": "Random Forest",
+    "best_f1_score": 0.9,
+    "features": [
+        {
+            "name": "age",
+            "type": "numeric",
+            "default": 56.0,
+            "minimum": 29.0,
+            "maximum": 77.0
+        },
+        {
+            "name": "sex",
+            "type": "numeric",
+            "default": 1.0,
+            "minimum": 0.0,
+            "maximum": 1.0
+        },
+        {
+            "name": "cp",
+            "type": "numeric",
+            "default": 3.0,
+            "minimum": 1.0,
+            "maximum": 4.0
+        },
+        {
+            "name": "trestbps",
+            "type": "numeric",
+            "default": 130.0,
+            "minimum": 94.0,
+            "maximum": 200.0
+        },
+        {
+            "name": "chol",
+            "type": "numeric",
+            "default": 241.0,
+            "minimum": 126.0,
+            "maximum": 564.0
+        },
+        {
+            "name": "fbs",
+            "type": "numeric",
+            "default": 0.0,
+            "minimum": 0.0,
+            "maximum": 1.0
+        },
+        {
+            "name": "restecg",
+            "type": "numeric",
+            "default": 1.0,
+            "minimum": 0.0,
+            "maximum": 2.0
+        },
+        {
+            "name": "thalach",
+            "type": "numeric",
+            "default": 153.0,
+            "minimum": 71.0,
+            "maximum": 202.0
+        },
+        {
+            "name": "exang",
+            "type": "numeric",
+            "default": 0.0,
+            "minimum": 0.0,
+            "maximum": 1.0
+        },
+        {
+            "name": "oldpeak",
+            "type": "numeric",
+            "default": 0.8,
+            "minimum": 0.0,
+            "maximum": 6.2
+        },
+        {
+            "name": "slope",
+            "type": "numeric",
+            "default": 2.0,
+            "minimum": 1.0,
+            "maximum": 3.0
+        },
+        {
+            "name": "ca",
+            "type": "numeric",
+            "default": 0.0,
+            "minimum": 0.0,
+            "maximum": 3.0
+        },
+        {
+            "name": "thal",
+            "type": "numeric",
+            "default": 3.0,
+            "minimum": 3.0,
+            "maximum": 7.0
+        }
+    ]
+}

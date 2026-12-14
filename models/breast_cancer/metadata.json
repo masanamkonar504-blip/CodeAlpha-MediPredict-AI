@@ -1,0 +1,217 @@
+{
+    "disease": "Breast Cancer",
+    "best_algorithm": "SVM",
+    "best_f1_score": 0.9761904761904762,
+    "features": [
+        {
+            "name": "radius1",
+            "type": "numeric",
+            "default": 13.37,
+            "minimum": 6.981,
+            "maximum": 28.11
+        },
+        {
+            "name": "texture1",
+            "type": "numeric",
+            "default": 18.84,
+            "minimum": 9.71,
+            "maximum": 39.28
+        },
+        {
+            "name": "perimeter1",
+            "type": "numeric",
+            "default": 86.24,
+            "minimum": 43.79,
+            "maximum": 188.5
+        },
+        {
+            "name": "area1",
+            "type": "numeric",
+            "default": 551.1,
+            "minimum": 143.5,
+            "maximum": 2501.0
+        },
+        {
+            "name": "smoothness1",
+            "type": "numeric",
+            "default": 0.09587,
+            "minimum": 0.05263,
+            "maximum": 0.1634
+        },
+        {
+            "name": "compactness1",
+            "type": "numeric",
+            "default": 0.09263,
+            "minimum": 0.01938,
+            "maximum": 0.3454
+        },
+        {
+            "name": "concavity1",
+            "type": "numeric",
+            "default": 0.06154,
+            "minimum": 0.0,
+            "maximum": 0.4268
+        },
+        {
+            "name": "concave_points1",
+            "type": "numeric",
+            "default": 0.0335,
+            "minimum": 0.0,
+            "maximum": 0.2012
+        },
+        {
+            "name": "symmetry1",
+            "type": "numeric",
+            "default": 0.1792,
+            "minimum": 0.106,
+            "maximum": 0.304
+        },
+        {
+            "name": "fractal_dimension1",
+            "type": "numeric",
+            "default": 0.06154,
+            "minimum": 0.04996,
+            "maximum": 0.09744
+        },
+        {
+            "name": "radius2",
+            "type": "numeric",
+            "default": 0.3242,
+            "minimum": 0.1115,
+            "maximum": 2.873
+        },
+        {
+            "name": "texture2",
+            "type": "numeric",
+            "default": 1.108,
+            "minimum": 0.3602,
+            "maximum": 4.885
+        },
+        {
+            "name": "perimeter2",
+            "type": "numeric",
+            "default": 2.287,
+            "minimum": 0.757,
+            "maximum": 21.98
+        },
+        {
+            "name": "area2",
+            "type": "numeric",
+            "default": 24.53,
+            "minimum": 6.802,
+            "maximum": 542.2
+        },
+        {
+            "name": "smoothness2",
+            "type": "numeric",
+            "default": 0.00638,
+            "minimum": 0.001713,
+            "maximum": 0.03113
+        },
+        {
+            "name": "compactness2",
+            "type": "numeric",
+            "default": 0.02045,
+            "minimum": 0.002252,
+            "maximum": 0.1354
+        },
+        {
+            "name": "concavity2",
+            "type": "numeric",
+            "default": 0.02589,
+            "minimum": 0.0,
+            "maximum": 0.396
+        },
+        {
+            "name": "concave_points2",
+            "type": "numeric",
+            "default": 0.01093,
+            "minimum": 0.0,
+            "maximum": 0.05279
+        },
+        {
+            "name": "symmetry2",
+            "type": "numeric",
+            "default": 0.01873,
+            "minimum": 0.007882,
+            "maximum": 0.07895
+        },
+        {
+            "name": "fractal_dimension2",
+            "type": "numeric",
+            "default": 0.003187,
+            "minimum": 0.0008948,
+            "maximum": 0.02984
+        },
+        {
+            "name": "radius3",
+            "type": "numeric",
+            "default": 14.97,
+            "minimum": 7.93,
+            "maximum": 36.04
+        },
+        {
+            "name": "texture3",
+            "type": "numeric",
+            "default": 25.41,
+            "minimum": 12.02,
+            "maximum": 49.54
+        },
+        {
+            "name": "perimeter3",
+            "type": "numeric",
+            "default": 97.66,
+            "minimum": 50.41,
+            "maximum": 251.2
+        },
+        {
+            "name": "area3",
+            "type": "numeric",
+            "default": 686.5,
+            "minimum": 185.2,
+            "maximum": 4254.0
+        },
+        {
+            "name": "smoothness3",
+            "type": "numeric",
+            "default": 0.1313,
+            "minimum": 0.07117,
+            "maximum": 0.2226
+        },
+        {
+            "name": "compactness3",
+            "type": "numeric",
+            "default": 0.2119,
+            "minimum": 0.02729,
+            "maximum": 1.058
+        },
+        {
+            "name": "concavity3",
+            "type": "numeric",
+            "default": 0.2267,
+            "minimum": 0.0,
+            "maximum": 1.252
+        },
+        {
+            "name": "concave_points3",
+            "type": "numeric",
+            "default": 0.09993,
+            "minimum": 0.0,
+            "maximum": 0.291
+        },
+        {
+            "name": "symmetry3",
+            "type": "numeric",
+            "default": 0.2822,
+            "minimum": 0.1565,
+            "maximum": 0.6638
+        },
+        {
+            "name": "fractal_dimension3",
+            "type": "numeric",
+            "default": 0.08004,
+            "minimum": 0.05504,
+            "maximum": 0.2075
+        }
+    ]
+}
