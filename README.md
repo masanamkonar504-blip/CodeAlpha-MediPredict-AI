@@ -112,7 +112,7 @@ This application is developed for educational and learning purposes only. It is 
 
 ## Developer
 
-**Masanam Konar**
+**Konar Masanam**
 
 GitHub: [masanamkonar504-blip](https://github.com/masanamkonar504-blip)
 
